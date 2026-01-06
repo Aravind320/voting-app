@@ -21,6 +21,7 @@ var pool = new Pool({
   connectionString: 'postgres://postgres:postgres@db/postgres'
 });
 
+
 async.retry(
   {times: 1000, interval: 1000},
   function(callback) {
