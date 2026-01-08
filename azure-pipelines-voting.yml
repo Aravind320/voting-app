@@ -58,7 +58,7 @@ stages:
     - script: |
         sudo apt-get update -y
         sudo apt-get install dos2unix -y
-        dos2unix scripts/updateK8sManifest.sh
+        dos2unix scripts/updateK8sManifests.sh
       displayName: 'Install pkgs'
     - task: ShellScript@2
       inputs:
