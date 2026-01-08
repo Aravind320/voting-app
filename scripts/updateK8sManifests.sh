@@ -3,7 +3,7 @@
 set -x
 
 # Set the repository URL
-REPO_URL="https://93WUqJU8AY8oGxYJ2n9hsPLVrddQUJYJqhJvrFVwr0FAU0xX8YSVJQQJ99CAACAAAAAAAAAAAAASAZDO20XC@dev.azure.com/<AZURE-DEVOPS-ORG-NAME>/voting-app/_git/voting-app"
+REPO_URL="https://93WUqJU8AY8oGxYJ2n9hsPLVrddQUJYJqhJvrFVwr0FAU0xX8YSVJQQJ99CAACAAAAAAAAAAAAASAZDO20XC@dev.azure.com/aravindcicdproj/voting-app/_git/voting-app"
 
 # Clone the git repository into the /tmp directory
 git clone "$REPO_URL" /tmp/temp_repo
