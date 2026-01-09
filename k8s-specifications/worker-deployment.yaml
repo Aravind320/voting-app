@@ -17,3 +17,5 @@ spec:
       containers:
       - image: aravindcicdproj.azurecr.io/workerapp:24
         name: worker
+      imagePullSecrets:
+      - name: acr-secret
