@@ -15,7 +15,7 @@ spec:
         app: result
     spec:
       containers:
-      - image: aravindcicdproj.azurecr.io/resultapp:27
+      - image: aravindcicdproj.azurecr.io/resultapp:28
         name: result
         ports:
         - containerPort: 80
