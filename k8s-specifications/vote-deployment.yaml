@@ -15,7 +15,7 @@ spec:
         app: vote
     spec:
       containers:
-      - image: aravindcicdproj/votingapp:19
+      - image: aravindcicdproj/votingapp:20
         name: vote
         ports:
         - containerPort: 80
